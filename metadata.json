@@ -1,0 +1,8 @@
+{
+  "name": "Remix Pyrex-beat-store",
+  "description": "Imported from GitHub: voidframexmadethis-crypto/Pyrex-beat-store",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

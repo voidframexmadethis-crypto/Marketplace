@@ -1,0 +1,5 @@
+export const CRYPTO_CONFIG = {
+  EVM_ADDRESS: '0x0000000000000000000000000000000000000000', // Replace with your ETH/USDC address
+  SOLANA_ADDRESS: '11111111111111111111111111111111', // Replace with your SOL address
+  BITCOIN_ADDRESS: '1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa', // Replace with your BTC address
+};
